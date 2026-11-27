@@ -1,0 +1,31 @@
+# Environment & Secrets
+.env
+**/.env
+.env.*
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Python / Backend
+backend/venv/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+**/.pytest_cache/
+*.db
+*.sqlite*
+
+# Uploaded & Extracted Runtime Artifacts
+backend/uploads/
+backend/extracted_projects/
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Logs & OS Files
+*.log
+.DS_Store
+Thumbs.db

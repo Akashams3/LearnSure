@@ -1,0 +1,6 @@
+{
+  "name": "LearnMate AI",
+  "description": "AI-powered personalized learning assistant with diagnostic placement assessments, tailored day-by-day study plans, interactive AI tutoring, smart practice quizzes, and learning analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

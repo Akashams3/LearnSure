@@ -1,0 +1,4 @@
+# AI module requirements are bundled with the backend.
+# Install everything from backend/requirements.txt:
+#
+#   cd ../backend && pip install -r requirements.txt

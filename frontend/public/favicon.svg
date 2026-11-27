@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="learnmate-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="url(#learnmate-grad)"/>
+  <!-- Sparkle / Star AI icon -->
+  <path d="M16 6L17.8 12.2L24 14L17.8 15.8L16 22L14.2 15.8L8 14L14.2 12.2L16 6Z" fill="#FFFFFF"/>
+  <circle cx="23" cy="8" r="1.5" fill="#A5B4FC"/>
+  <circle cx="9" cy="22" r="1.5" fill="#C4B5FD"/>
+</svg>
